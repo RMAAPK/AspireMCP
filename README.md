@@ -1,6 +1,6 @@
 # AspireMCP — Native Control for Vectric Aspire
 
-**Status:** Alpha / private review. AspireMCP is an independent, community project for controlling a running Vectric Aspire desktop session through its native Windows UI. It is not an official Vectric product and is not affiliated with or endorsed by Vectric Ltd.
+**Status:** Public alpha / community review. AspireMCP is an independent, community project for controlling a running Vectric Aspire desktop session through its native Windows UI. It is not an official Vectric product and is not affiliated with or endorsed by Vectric Ltd.
 
 The goal is to let an MCP-compatible assistant inspect Aspire and operate complete workflows—drawing, editing, creating and previewing toolpaths, and eventually exporting—without relying on Lua gadgets. This repository is the initial control layer, not yet a guarantee of complete or production-ready coverage.
 
@@ -33,6 +33,12 @@ The server uses only the Python standard library.
 ## Install and configure
 
 1. Clone the repository and keep Aspire open in the same Windows session as the MCP host.
+
+```powershell
+git clone https://github.com/RMAAPK/AspireMCP.git
+cd AspireMCP
+```
+
 2. Add AspireMCP to the MCP host's configuration. Example:
 
 ```json
@@ -40,7 +46,7 @@ The server uses only the Python standard library.
   "mcpServers": {
     "aspiremcp": {
       "command": "python",
-      "args": ["C:\Users\YOUR_USER\Desktop\AspireMCP\server.py"]
+      "args": ["C:\\Users\\YOUR_USER\\Desktop\\AspireMCP\\server.py"]
     }
   }
 }
